@@ -42,7 +42,7 @@ Webディレクションの段取り、合意形成、意思決定、公開前�
 
 ## 関連
 
-- 用語や業務の詳しい説明は [ディレクション辞書](https://github.com/disa-jp/direction-dictionary)（Web版: https://dic.drsp.cc/）にあります。7分野の分け方は辞書と同じです
+- 用語や業務の詳しい説明は [ディレクション辞書](https://github.com/disa-jp/direction-dictionary)（Web版: <https://dic.drsp.cc/>）にあります。7分野の分け方は辞書と同じです
 - 自社のチームに合わせた運用ルールを作りたい場合は、DiSAが一緒に作ります。[企業支援](https://drsp.cc/business/) をご覧ください
 
 ## ライセンス
